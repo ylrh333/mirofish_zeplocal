@@ -1,0 +1,86 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# 环境变量（保护敏感信息）
+.env
+.env.local
+.env.*
+!.env.example
+.env.*.local
+.env.development
+.env.test
+.env.production
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+.eggs/
+*.egg-info/
+dist/
+build/
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 测试
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Cursor
+.cursor/
+.claude/
+
+# GitHub Actions workflows are intentionally omitted from the public release.
+.github/
+
+# 文档与测试程序
+mydoc/
+mytest/
+
+# 日志文件
+backend/logs/
+*.log
+
+# 上传文件
+backend/uploads/
+
+# Docker 数据
+data/
+
+# 构建产物
+frontend/dist/
+frontend/.vite/
+
+# 本机参考资料，不进入公开仓库
+参考/
+
+# 备份/临时文件
+*.bak
+*.bak*
+*.bak2
+*.bak3
+*.backup
+*.backup*
+*.broken
+*_backup.py
+
+# 本机启动记录
+启动步骤.local.md
+LOCAL-STARTUP.local.md
