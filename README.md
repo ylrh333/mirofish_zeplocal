@@ -95,7 +95,15 @@ Click the image to watch MiroFish's deep prediction of the lost ending based on 
 
 ## 🚀 Quick Start
 
-The recommended repository name is `mirofish_zeplocal`. See [docs/DEPLOYMENT.md](./docs/DEPLOYMENT.md) for the full deployment guide.
+The recommended repository name is `mirofish_zeplocal`. This fork is maintained as a self-hosted local graph backend edition of MiroFish. It keeps upstream MiroFish attribution and focuses on replacing the default Zep Cloud graph-memory path with Neo4j + Qdrant so users can run simulations locally with fewer hosted-service dependencies.
+
+Maintainer and contributor resources:
+
+- [MAINTAINERS.md](./MAINTAINERS.md): maintenance scope and verification commands.
+- [CONTRIBUTING.md](./CONTRIBUTING.md): local setup, pull request checklist, and security guidance.
+- [docs/CODEX_FOR_OSS_APPLICATION.md](./docs/CODEX_FOR_OSS_APPLICATION.md): Codex for OSS maintainer application notes and project roadmap.
+
+See [docs/DEPLOYMENT.md](./docs/DEPLOYMENT.md) for the full deployment guide.
 
 If you are not familiar with local deployment, copy [docs/AI_DEPLOYMENT_PROMPT.md](./docs/AI_DEPLOYMENT_PROMPT.md) into a local AI coding assistant. It can check your environment, create the config file, start services, and verify the deployment. You only need to fill in your own API keys; the AI assistant should not print or upload them.
 

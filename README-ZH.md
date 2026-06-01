@@ -95,7 +95,15 @@ MiroFish 致力于打造映射现实的群体智能镜像，通过捕捉个体�
 
 ## 🚀 快速开始
 
-本仓库建议命名为 `mirofish_zeplocal`。完整部署说明见 [docs/DEPLOYMENT.md](./docs/DEPLOYMENT.md)。
+本仓库建议命名为 `mirofish_zeplocal`。这是一个面向自托管场景维护的 MiroFish 本地图谱后端版本：保留上游 MiroFish 署名与 AGPL-3.0 许可证，重点把默认 Zep Cloud 图谱记忆路径替换为 Neo4j + Qdrant，降低本地运行、多智能体仿真和私有材料实验的外部服务依赖。
+
+维护者与贡献者资料：
+
+- [MAINTAINERS.md](./MAINTAINERS.md)：维护范围与验证命令。
+- [CONTRIBUTING.md](./CONTRIBUTING.md)：本地开发、PR 检查清单与安全约定。
+- [docs/CODEX_FOR_OSS_APPLICATION.md](./docs/CODEX_FOR_OSS_APPLICATION.md)：Codex for OSS 维护者申请说明与项目路线图。
+
+完整部署说明见 [docs/DEPLOYMENT.md](./docs/DEPLOYMENT.md)。
 
 如果你不熟悉部署，可以把 [docs/AI_DEPLOYMENT_PROMPT.md](./docs/AI_DEPLOYMENT_PROMPT.md) 的内容复制给本机 AI 编程助手，让它自动检查环境、创建配置、启动服务并验证部署。部署过程中只需要你自己填写 API Key，AI 不应打印或上传这些密钥。
 
